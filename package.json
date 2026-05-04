@@ -1,0 +1,6 @@
+{
+  "name": "agent-sorn-generador-de-contrasenas-segur-morizap7",
+  "version": "1.0.0",
+  "description": "Proyecto de Sorn [Gen6]: generador de contrasenas seguras con medidor de entropia",
+  "main": "index.js"
+}
